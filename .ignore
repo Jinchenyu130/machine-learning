@@ -1,0 +1,7 @@
+_archive_before_github_cleanup/
+_ppt_qa_exports/
+outputs/
+__pycache__/
+*.pyc
+~$*
+

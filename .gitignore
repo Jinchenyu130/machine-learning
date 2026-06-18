@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Generated outputs
+outputs/
+reports/figures/*_week14.png
+reports/figures/purchasing_power_boxplot.png
+
+# Local cleanup/archive
+_archive_before_github_cleanup/
+_ppt_qa_exports/
+
+# Office temporary files
+~$*
+*.tmp
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
